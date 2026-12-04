@@ -1,0 +1,36 @@
+department_id,department_code,department_name,faculty,head_of_department,established_year,building,num_faculty_members,num_students,undergraduate_programs,graduate_programs,annual_budget_usd,research_grants_usd,avg_gpa,graduation_rate_pct,email
+D001,CS01,Computer Science,Engineering & Technology,Ayesha Siddiqui,1979,Science Block A,59,713,1,0,721000,754000,2.97,88.7,computer_science@university.edu
+D002,EE02,Electrical Engineering,Engineering & Technology,Sara Malik,1978,Engineering Hall,14,211,1,3,1102000,517000,3.32,83.7,electrical_engineering@university.edu
+D003,ME03,Mechanical Engineering,Engineering & Technology,Bilal Hussain,2016,Engineering Hall,40,1356,4,1,176000,777000,3.46,87.5,mechanical_engineering@university.edu
+D004,CE04,Civil Engineering,Engineering & Technology,Omar Sheikh,1986,Engineering Annex,21,590,3,2,568000,94000,3.17,78.1,civil_engineering@university.edu
+D005,SE05,Software Engineering,Engineering & Technology,Hina Raza,1999,Science Block A,14,1644,3,2,661000,387000,2.96,76.2,software_engineering@university.edu
+D006,MAT06,Mathematics,Natural Sciences,Ahmed Khan,2007,Science Block B,57,292,3,1,1083000,791000,3.1,70.2,mathematics@university.edu
+D007,PHY07,Physics,Natural Sciences,Hina Raza,2005,Science Block B,36,719,2,0,1644000,166000,3.16,73.9,physics@university.edu
+D008,CHE08,Chemistry,Natural Sciences,Imran Ali,1999,Science Block C,50,1450,3,0,1152000,167000,3.22,75.6,chemistry@university.edu
+D009,BIO09,Biology,Natural Sciences,Sana Iqbal,1967,Science Block C,15,619,2,2,1442000,410000,3.09,73.9,biology@university.edu
+D010,STA10,Statistics,Natural Sciences,Usman Tariq,2006,Science Block B,53,1172,3,1,2029000,146000,3.09,74.9,statistics@university.edu
+D011,ES11,Environmental Science,Natural Sciences,Fatima Noor,1979,Science Block C,49,967,3,3,716000,521000,3.25,89.2,environmental_science@university.edu
+D012,BA12,Business Administration,Management Sciences,Omar Sheikh,2008,Business School,52,477,1,1,1879000,610000,2.94,78.7,business_administration@university.edu
+D013,AF13,Accounting & Finance,Management Sciences,Hassan Javed,2011,Business School,47,173,4,2,619000,698000,3.52,89.0,accounting_finance@university.edu
+D014,ECO14,Economics,Management Sciences,Imran Ali,1994,Business School,30,1040,3,0,163000,739000,3.51,75.4,economics@university.edu
+D015,MAR15,Marketing,Management Sciences,Sana Iqbal,2005,Business School,52,761,2,0,2229000,623000,3.04,78.5,marketing@university.edu
+D016,EL16,English Literature,Humanities,Hina Raza,1966,Arts Building,50,813,2,0,608000,371000,3.52,91.3,english_literature@university.edu
+D017,HIS17,History,Humanities,Kamran Butt,2001,Arts Building,15,643,3,1,472000,87000,3.41,90.8,history@university.edu
+D018,PHI18,Philosophy,Humanities,Zain Abbas,1975,Arts Building,54,1123,2,1,1235000,540000,3.51,79.8,philosophy@university.edu
+D019,LIN19,Linguistics,Humanities,Usman Tariq,2007,Arts Building,57,788,2,1,1679000,448000,3.53,80.6,linguistics@university.edu
+D020,PSY20,Psychology,Social Sciences,Ahmed Khan,2002,Social Sciences Block,16,842,2,1,2418000,235000,3.31,68.2,psychology@university.edu
+D021,SOC21,Sociology,Social Sciences,Sana Iqbal,1986,Social Sciences Block,16,214,1,1,440000,526000,3.07,86.7,sociology@university.edu
+D022,PS22,Political Science,Social Sciences,Maria Qureshi,1995,Social Sciences Block,58,1319,2,1,1145000,803000,3.23,79.4,political_science@university.edu
+D023,IR23,International Relations,Social Sciences,Fatima Noor,1992,Social Sciences Block,54,1032,1,0,1833000,478000,3.5,69.5,international_relations@university.edu
+D024,EDU24,Education,Education,Fatima Noor,2016,Education Center,37,1641,1,0,597000,254000,3.03,83.0,education@university.edu
+D025,SE25,Special Education,Education,Hina Raza,1980,Education Center,23,720,2,3,458000,453000,3.47,92.0,special_education@university.edu
+D026,LAW26,Law,Law,Sana Iqbal,1965,Law Chambers,53,1257,1,0,532000,771000,3.49,72.7,law@university.edu
+D027,MED27,Medicine,Health Sciences,Kamran Butt,1968,Medical Complex,25,971,4,3,824000,388000,2.9,78.9,medicine@university.edu
+D028,NUR28,Nursing,Health Sciences,Nida Farooq,2015,Medical Complex,39,1576,4,2,2426000,677000,3.4,72.3,nursing@university.edu
+D029,PHA29,Pharmacy,Health Sciences,Nida Farooq,1999,Medical Complex,15,1336,3,1,399000,765000,3.12,69.4,pharmacy@university.edu
+D030,PH30,Public Health,Health Sciences,Sara Malik,1976,Medical Complex,15,1190,4,1,430000,609000,2.95,92.1,public_health@university.edu
+D031,ARC31,Architecture,Arts & Design,Maria Qureshi,2003,Design Studio,48,654,4,0,312000,634000,2.96,86.4,architecture@university.edu
+D032,FA32,Fine Arts,Arts & Design,Nida Farooq,1985,Design Studio,25,1521,3,2,1127000,271000,3.18,86.8,fine_arts@university.edu
+D033,MC33,Media & Communication,Arts & Design,Kamran Butt,1969,Media Center,32,1689,3,3,188000,469000,3.33,83.8,media_communication@university.edu
+D034,AGR34,Agriculture,Agricultural Sciences,Zain Abbas,1981,Agri Complex,46,586,1,0,692000,357000,3.52,92.6,agriculture@university.edu
+D035,DS35,Data Science,Engineering & Technology,Sana Iqbal,1999,Science Block A,22,1047,3,2,1389000,626000,3.59,90.6,data_science@university.edu
